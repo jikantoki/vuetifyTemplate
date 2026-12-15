@@ -3,7 +3,7 @@
   v-card.content(elevation="4")
     .text-h1
       span VueTemp {{ PackageJson.version }}
-      img.ontext(:src="require('@/assets/logo.png')")
+      img.ontext(:src="logoPng")
     hr
     .text-h6 Vuetifyを簡単に構築できるサンプル
     .btns
@@ -27,7 +27,7 @@
     hr
     p このコンポーネントを使えば、エモい感じで画像を簡単に表示できます
     .img-wrap.my-4
-      img.big-img(:src="require('@/assets/img001.jpg')")
+      img.big-img(:src="img001")
       p.text-h1 テキストを入力
 .wrap
   v-card.content(elevation="4")
@@ -42,6 +42,8 @@ popup(ref="componentPopup")
  * ページ推移ごとにmountedを実行する必要があるため、どのviewsでも読み込むこと
  */
 import mixins from '@/functions/mixins'
+import logoPng from '@/assets/logo.png'
+import img001 from '@/assets/img001.jpg'
 import webpush from '@/webpush'
 import componentPopup from '@/components/componentPopup'
 
@@ -52,7 +54,9 @@ export default {
   mixins: [mixins],
   data() {
     return {
-      notificationText: '通知テスト12345🤓'
+      notificationText: '通知テスト12345🤓',
+      logoPng,
+      img001
     }
   },
   mounted() {},

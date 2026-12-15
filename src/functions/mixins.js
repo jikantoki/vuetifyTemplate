@@ -6,7 +6,7 @@
 import router from '@/router/router'
 import adsense from '@/components/common/commonAdsense'
 import ajaxFunctions from './ajaxFunctions'
-import PackageJson from '/package.json'
+import PackageJson from '../../package.json'
 
 export default {
   components: {

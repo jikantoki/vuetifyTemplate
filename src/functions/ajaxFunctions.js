@@ -47,7 +47,7 @@ export default {
         if (request.readyState == 4) {
           if (request.status === 200) {
             //console.log(request)
-            let response = {}
+            let response
             try {
               response = {
                 body: JSON.parse(request.response),

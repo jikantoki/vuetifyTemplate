@@ -3,7 +3,7 @@
     <v-row class="text-center">
       <v-col cols="12">
         <v-img
-          :src="require('../assets/logo.svg')"
+          :src="logoSvg"
           class="my-3"
           contain
           height="200"
@@ -76,10 +76,12 @@
 </template>
 
 <script>
+import logoSvg from '../assets/logo.svg'
 export default {
   name: 'HelloWorld',
 
   data: () => ({
+    logoSvg,
     ecosystem: [
       {
         text: 'vuetify-loader',

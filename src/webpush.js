@@ -74,7 +74,7 @@ export default {
  */
 function urlB64ToUint8Array(base64String) {
   const padding = '='.repeat((4 - (base64String.length % 4)) % 4)
-  const base64 = (base64String + padding).replace(/\-/g, '+').replace(/_/g, '/')
+  const base64 = (base64String + padding).replace(/-/g, '+').replace(/_/g, '/')
 
   const rawData = window.atob(base64)
   const outputArray = new Uint8Array(rawData.length)
@@ -95,12 +95,12 @@ const getRequest = async (listenFlag = false) => {
   /**
    * 共通変数
    */
-  const PUBLIC_KEY = process.env.VUE_APP_WebPush_PublicKey
+  const PUBLIC_KEY = import.meta.env.VITE_WebPush_PublicKey
   // 取得したPublicKeyを「UInt8Array」形式に変換する
   const applicationServerKey = urlB64ToUint8Array(PUBLIC_KEY)
 
   // push managerにサーバーキーを渡し、トークンを取得
-  let subscription = undefined
+  let subscription
 
   let permission = Notification.permission
   if (permission === 'granted' || listenFlag) {

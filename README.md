@@ -6,14 +6,14 @@ Vuetifyを簡単にインストールしてすぐ使うためのテンプレー�
 
 ## 前提
 
-Node.jsとnpmとyarnくらい入ってるよね！（投げやり）
+Node.js 24以上（24 / 26対応）とYarn
 デプロイ先はVercelを想定してるけど多分どこでも動きます
 
 ## INCLUDED
 
-- Vue CLI Service
+- Vite
 - Vue3
-- Vuetify3
+- Vuetify4
 - Vuetify ダークテーマ
 - Vue-router
 - VSCode、Git、Eslint、Prettier周りの設定ファイル
@@ -30,6 +30,16 @@ Node.jsとnpmとyarnくらい入ってるよね！（投げやり）
 - コピペで使えるpugテンプレート
 - 汎用性の高い関数群
 - ダークテーマ切り替えボタン
+
+## 開発
+
+```sh
+yarn install
+yarn dev    # http://localhost:12345
+yarn build
+```
+
+環境変数はVite形式（`VITE_`接頭辞）。WebPush公開鍵は `VITE_WebPush_PublicKey`。
 
 ## 制作予定
 

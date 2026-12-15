@@ -5,7 +5,7 @@ import { loadFonts } from './plugins/webfontloader'
 import router from './router/router'
 import i18n from './i18n'
 
-require('@/styles/color.scss')
+import '@/styles/color.scss'
 
 loadFonts()
 
