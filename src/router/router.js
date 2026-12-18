@@ -26,6 +26,11 @@ const routes = [
     }
   },
   {
+    path: '/coin', // [COIN] コインページ（コメントアウトで無効化）
+    name: 'coin',
+    component: () => import('../views/CoinView.vue')
+  },
+  {
     path: '/about',
     meta: {
       title: 'About'
